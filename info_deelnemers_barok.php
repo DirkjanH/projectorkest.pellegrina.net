@@ -368,6 +368,20 @@
                                         <li>IV. Libera me de sanguinibus Deus</li>
                                         <li>V. Quoniam si voluisses</li>
                                 </ul>
+                                <p><b>N.B.</b> de stemverdeling SSAA is:</p>
+                                <div class="cols2">
+                                        <ul>
+                                                <li>Anke Muusse (S1)</li>
+                                                <li>Joyce Vermeer (S1)</li>
+                                                <li>Anne Hodgkinson (S1)</li>
+                                                <li>Angeneta Kieskamp (S2)</li>
+                                                <li>Rhona Lonergan (S2)</li>
+                                                <li>Birthe Rubehn (A1)</li>
+                                                <li>Vivian Stemerdink (A1)</li>
+                                                <li>Marleen van Reenen (A2)</li>
+                                                <li>Tonnie Sedee- de Wit (A2)</li>
+                                        </ul>
+                                </div>
                         </div>
                         <div class="cols3">
                                 <ul>
