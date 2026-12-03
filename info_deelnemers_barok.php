@@ -71,7 +71,7 @@
                                         </tr>
                                         <tr>
                                                 <td>Zelenka</td>
-                                                <td>Ecce nunc benedicite, ZWV 99</td>
+                                                <td>Ecce nunc benedicite</td>
                                                 <td></td>
                                                 <td>satb</td>
                                                 <td>SATB</td>
@@ -104,7 +104,7 @@
                                         <tr>
                                                 <td></td>
                                                 <td></td>
-                                                <td>IV. Libera me de sanguinibus Deus</td>
+                                                <td>IV. Libera me</td>
                                                 <td>aa</td>
                                                 <td></td>
                                                 <td>Vivian, Tonnie</td>
