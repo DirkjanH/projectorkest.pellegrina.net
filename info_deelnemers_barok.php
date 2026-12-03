@@ -311,7 +311,7 @@
                                                 <li>Hendrik Nijhuis, contrabas</li>
                                                 <li>David Jorritsma, claviorganum</li>
                                         </ul>
-                                        <p>De verdeling van het Requiem is anders daar krijgt
+                                        <p>De verdeling van het Requiem is anders; daar krijgt
                                                 iedereen nog bericht over.</p>
                                 </div>
                         </div>
