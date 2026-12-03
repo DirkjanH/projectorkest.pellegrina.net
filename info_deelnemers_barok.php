@@ -40,9 +40,8 @@
                                 buitenland. Vier zangers en vijf instrumentalisten die afgelopen
                                 zomer niet van de partij waren, maken nu de bezetting compleet.
                         </p>
-                        <h2 class="w3-center w3-flat-belize-hole w3-table-all">Verdeling van
-                                de soli</h2>
-                        <table>
+                        <h2 class="w3-center w3-flat-belize-hole">Verdeling van de soli</h2>
+                        <table class="w3-table-all">
                                 <thead>
                                         <tr>
                                                 <th>Componist</th>
