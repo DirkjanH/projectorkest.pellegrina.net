@@ -284,6 +284,37 @@
                                                         target="_blank">Cello, double bass, bassoon</a></li>
                                 </ul>
                         </div>
+                        <div class="w3-panel w3-border w3-light-grey">
+                                <p><b>N.B.</b> de basisverdeling van het orkest is:</p>
+                                <div class="cols2">
+                                        <ul>
+                                                <li>Lizet Penson, blokfluit 1</li>
+                                                <li>Angeneta Kieskamp, blokfluit 2</li>
+                                                <li>Frans Grijzenhout, hobo 1</li>
+                                                <li>Irene Postma, hobo 2</li>
+                                                <li>Inge Lukkien, fagot</li>
+                                                <li>Pierre Eijgenraam, alttrombone</li>
+                                                <li>Mitchell Sandler, bas/tenortrombone</li>
+                                                <li>Cor Nooijen, trombone (baspartij)</li>
+                                                <li>Femke Huizinga, viool 1 (concertmeester)</li>
+                                                <li>Barbara Vermaas, viool 1</li>
+                                                <li>Corinne Britzel, viool 1</li>
+                                                <li>Birgit Apfelbaum, viool 1</li>
+                                                <li>Lea Schuiling, viool 2 (aanvoerder)</li>
+                                                <li>Hanneke Geurtsen, viool 2</li>
+                                                <li>Karin Hoogendoorn, viool 2</li>
+                                                <li>Baukje van Schie, altviool/viool (aanvoerder)</li>
+                                                <li>Peter Klusener, altviool/viool</li>
+                                                <li>Renske Ligtmans, altviool</li>
+                                                <li>Patrick Vercammen, cello (aanvoerder)</li>
+                                                <li>Sanne Lulofs, cello</li>
+                                                <li>Hendrik Nijhuis, contrabas</li>
+                                                <li>David Jorritsma, claviorganum</li>
+                                        </ul>
+                                        <p>De verdeling van het Requiem is anders daar krijgt
+                                                iedereen nog bericht over.</p>
+                                </div>
+                        </div>
                         <h4>Biber, Heinrich - De Profundis</h4>
                         <div class="cols3">
                                 <ul>
