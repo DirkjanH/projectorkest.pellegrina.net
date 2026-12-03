@@ -206,7 +206,7 @@
                                 </ul>
                         </div>
                         <h3>Alle deelnemers</h3>
-                        <table>
+                        <table class="w3-table-all">
                                 <thead>
                                         <tr>
                                                 <th>Naam</th>
