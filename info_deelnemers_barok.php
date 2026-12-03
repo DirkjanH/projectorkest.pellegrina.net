@@ -35,7 +35,8 @@
                                 <strong>zaterdagavond 16 januari in de Grote of Sint-Barbarakerk
                                         in Culemborg</strong>. Femke werkt weer met het orkest en
                                 speelt mee als concertmeester. Dirkjan werkt met de solisten en
-                                het koor en dirigeert het geheel. Niet alle deelnemers van
+                                het koor en dirigeert het geheel. Mitchell komt trombone spelen
+                                en wie weet hier en daar meezingen. Niet alle deelnemers van
                                 afgelopen zomer zijn weer beschikbaar, met name die uit het
                                 buitenland. Vier zangers en vijf instrumentalisten die afgelopen
                                 zomer niet van de partij waren, maken nu de bezetting compleet.
