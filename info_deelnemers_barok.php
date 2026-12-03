@@ -204,162 +204,162 @@
                                         <li><a href="https://pellegrina.net/pdf/2026-2/Biber/Biber - Requiem f - BC.pdf"
                                                         target="_blank">BC</a></li>
                                 </ul>
+                                <h3>Alle deelnemers</h3>
+                                <table class="w3-table-all">
+                                        <thead>
+                                                <tr>
+                                                        <th>Naam</th>
+                                                        <th>Stemsoort/instrument</th>
+                                                </tr>
+                                        </thead>
+                                        <tbody>
+                                                <tr>
+                                                        <td>Anke Muusse</td>
+                                                        <td>sopraan</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Joyce Vermeer</td>
+                                                        <td>sopraan</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Angeneta Kieskamp</td>
+                                                        <td>sopraan in het koor, blokfluit 2</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Rhona Lonergan</td>
+                                                        <td>sopraan</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Anne Hodgkinson</td>
+                                                        <td>sopraan</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Birthe Rubehn</td>
+                                                        <td>sopraan 2</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Vivian Stemerdink</td>
+                                                        <td>mezzosopraan/alt</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Marleen van Reenen</td>
+                                                        <td>alt</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Tonnie Sedee- de Wit</td>
+                                                        <td>alt</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Joost Fransen</td>
+                                                        <td>tenor</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Rene Jakobs</td>
+                                                        <td>tenor</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Piet Schipper</td>
+                                                        <td>tenor (alleen koren)</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Frits Muusse</td>
+                                                        <td>bas</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Jurgen van der Ent</td>
+                                                        <td>bas</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Stefan Op de Beek</td>
+                                                        <td>bas</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Peter van Zaanen</td>
+                                                        <td>bas</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Lizet Penson</td>
+                                                        <td>blokfluit 1</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Irene Postma</td>
+                                                        <td>hobo</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Frans Grijzenhout</td>
+                                                        <td>hobo</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Inge Lukkien</td>
+                                                        <td>fagot</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Pierre Eijgenraam</td>
+                                                        <td>alttrombone</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Mitchell Sandler</td>
+                                                        <td>bas/tenortrombone</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Cor Nooijen</td>
+                                                        <td>trombone (baspartij)</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Barbara Vermaas</td>
+                                                        <td>viool 1</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Corinne Britzel</td>
+                                                        <td>viool 1</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Birgit Apfelbaum</td>
+                                                        <td>viool 1</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Hanneke Geurtsen</td>
+                                                        <td>viool 2</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Lea Schuiling</td>
+                                                        <td>viool 2</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Karin Hoogendoorn</td>
+                                                        <td>viool 2</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Peter Klusener</td>
+                                                        <td>(alt)viool</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Renske Ligtmans</td>
+                                                        <td>altviool</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Baukje van Schie</td>
+                                                        <td>altviool/viool</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Sanne Lulofs</td>
+                                                        <td>cello</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Patrick Vercammen</td>
+                                                        <td>cello</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>Hendrik Nijhuis</td>
+                                                        <td>contrabas</td>
+                                                </tr>
+                                                <tr>
+                                                        <td>David Jorritsma</td>
+                                                        <td>klavecimbel, orgel of claviorganum</td>
+                                                </tr>
+                                        </tbody>
+                                </table>
                         </div>
-                        <h3>Alle deelnemers</h3>
-                        <table class="w3-table-all">
-                                <thead>
-                                        <tr>
-                                                <th>Naam</th>
-                                                <th>Stemsoort/instrument</th>
-                                        </tr>
-                                </thead>
-                                <tbody>
-                                        <tr>
-                                                <td>Anke Muusse</td>
-                                                <td>sopraan</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Joyce Vermeer</td>
-                                                <td>sopraan</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Angeneta Kieskamp</td>
-                                                <td>sopraan in het koor, blokfluit 2</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Rhona Lonergan</td>
-                                                <td>sopraan</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Anne Hodgkinson</td>
-                                                <td>sopraan</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Birthe Rubehn</td>
-                                                <td>sopraan 2</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Vivian Stemerdink</td>
-                                                <td>mezzosopraan/alt</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Marleen van Reenen</td>
-                                                <td>alt</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Tonnie Sedee- de Wit</td>
-                                                <td>alt</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Joost Fransen</td>
-                                                <td>tenor</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Rene Jakobs</td>
-                                                <td>tenor</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Piet Schipper</td>
-                                                <td>tenor (alleen koren)</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Frits Muusse</td>
-                                                <td>bas</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Jurgen van der Ent</td>
-                                                <td>bas</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Stefan Op de Beek</td>
-                                                <td>bas</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Peter van Zaanen</td>
-                                                <td>bas</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Lizet Penson</td>
-                                                <td>blokfluit 1</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Irene Postma</td>
-                                                <td>hobo</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Frans Grijzenhout</td>
-                                                <td>hobo</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Inge Lukkien</td>
-                                                <td>fagot</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Pierre Eijgenraam</td>
-                                                <td>alttrombone</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Mitchell Sandler</td>
-                                                <td>bas/tenortrombone</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Cor Nooijen</td>
-                                                <td>trombone (baspartij)</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Barbara Vermaas</td>
-                                                <td>viool 1</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Corinne Britzel</td>
-                                                <td>viool 1</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Birgit Apfelbaum</td>
-                                                <td>viool 1</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Hanneke Geurtsen</td>
-                                                <td>viool 2</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Lea Schuiling</td>
-                                                <td>viool 2</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Karin Hoogendoorn</td>
-                                                <td>viool 2</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Peter Klusener</td>
-                                                <td>(alt)viool</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Renske Ligtmans</td>
-                                                <td>altviool</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Baukje van Schie</td>
-                                                <td>altviool/viool</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Sanne Lulofs</td>
-                                                <td>cello</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Patrick Vercammen</td>
-                                                <td>cello</td>
-                                        </tr>
-                                        <tr>
-                                                <td>Hendrik Nijhuis</td>
-                                                <td>contrabas</td>
-                                        </tr>
-                                        <tr>
-                                                <td>David Jorritsma</td>
-                                                <td>klavecimbel, orgel of claviorganum</td>
-                                        </tr>
-                                </tbody>
-                        </table>
                 </div>
         </div>
 </body>
