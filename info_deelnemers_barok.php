@@ -54,7 +54,7 @@
                                 </thead>
                                 <tbody>
                                         <tr>
-                                                <td>Heinichen, Johann David</td>
+                                                <td>Heinichen</td>
                                                 <td>Concerto à 7 S.215</td>
                                                 <td></td>
                                                 <td></td>
@@ -62,7 +62,7 @@
                                                 <td></td>
                                         </tr>
                                         <tr>
-                                                <td>Biber, Heinrich</td>
+                                                <td>Biber</td>
                                                 <td>De Profundis</td>
                                                 <td></td>
                                                 <td>satb</td>
@@ -70,7 +70,7 @@
                                                 <td>Birthe, Marleen, René, Stefan</td>
                                         </tr>
                                         <tr>
-                                                <td>Zelenka, Jan Dismas</td>
+                                                <td>Zelenka</td>
                                                 <td>Ecce nunc benedicite, ZWV 99</td>
                                                 <td></td>
                                                 <td>satb</td>
@@ -78,7 +78,7 @@
                                                 <td>Vivian, Birthe, Peter, Frits</td>
                                         </tr>
                                         <tr>
-                                                <td>Hasse, Johann Adolph</td>
+                                                <td>Hasse</td>
                                                 <td>Miserere in c moll</td>
                                                 <td></td>
                                                 <td>ssaa</td>
@@ -88,7 +88,7 @@
                                         <tr>
                                                 <td></td>
                                                 <td></td>
-                                                <td>00:00 I. Miserere mei Deus</td>
+                                                <td>I. Miserere mei Deus</td>
                                                 <td>ssaa</td>
                                                 <td>SSAA</td>
                                                 <td>Joyce, Anne, Marie, Tonnie</td>
@@ -96,7 +96,7 @@
                                         <tr>
                                                 <td></td>
                                                 <td></td>
-                                                <td>03:44 II.Tibi soli peccavi</td>
+                                                <td>II. Tibi soli peccavi</td>
                                                 <td>s</td>
                                                 <td></td>
                                                 <td>Joyce</td>
@@ -104,7 +104,7 @@
                                         <tr>
                                                 <td></td>
                                                 <td></td>
-                                                <td>12:15 IV. Libera me de sanguinibus Deus</td>
+                                                <td>IV. Libera me de sanguinibus Deus</td>
                                                 <td>aa</td>
                                                 <td></td>
                                                 <td>Vivian, Tonnie</td>
@@ -112,13 +112,13 @@
                                         <tr>
                                                 <td></td>
                                                 <td></td>
-                                                <td>15:06 V. Quoniam si voluisses</td>
+                                                <td>V. Quoniam si voluisses</td>
                                                 <td>s</td>
                                                 <td></td>
                                                 <td>Anne</td>
                                         </tr>
                                         <tr>
-                                                <td>Heinichen, Johann David</td>
+                                                <td>Heinichen</td>
                                                 <td>Confitebor S.32</td>
                                                 <td></td>
                                                 <td>satb</td>
@@ -126,7 +126,7 @@
                                                 <td>Birthe, Vivian, Joost, Peter</td>
                                         </tr>
                                         <tr>
-                                                <td>Biber, Heinrich</td>
+                                                <td>Biber</td>
                                                 <td>Requiem in f</td>
                                                 <td></td>
                                                 <td>ssatb</td>
