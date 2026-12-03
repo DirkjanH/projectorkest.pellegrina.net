@@ -312,29 +312,29 @@
                                         <li><a href="https://pellegrina.net/pdf/2026-2/Biber_DP/Biber - De profundis - Organo.pdf"
                                                         target="_blank">BC part with empty stave</a></li>
                                 </ul>
-                                <div class="w3-panel w3-border w3-light-grey">
-                                        <p><b>N.B.</b> de stemverdeling voor werken in SATB
-                                                bezetting is:</p>
-                                        <div class="cols2">
-                                                <ul>
-                                                        <li>Anke Muusse (S)</li>
-                                                        <li>Joyce Vermeer (S)</li>
-                                                        <li>Angeneta Kieskamp (S)</li>
-                                                        <li>Rhona Lonergan (S)</li>
-                                                        <li>Anne Hodgkinson (S)</li>
-                                                        <li>Birthe Rubehn (A)</li>
-                                                        <li>Vivian Stemerdink (A)</li>
-                                                        <li>Marleen van Reenen (A)</li>
-                                                        <li>Tonnie Sedee- de Wit (A)</li>
-                                                        <li>Joost Fransen (T)</li>
-                                                        <li>Rene Jakobs (T)</li>
-                                                        <li>Piet Schipper (T)</li>
-                                                        <li>Frits Muusse (B)</li>
-                                                        <li>Jurgen van der Ent (B)</li>
-                                                        <li>Stefan Op de Beek (B)</li>
-                                                        <li>Peter van Zaanen (B)</li>
-                                                </ul>
-                                        </div>
+                        </div>
+                        <div class="w3-panel w3-border w3-light-grey">
+                                <p><b>N.B.</b> de stemverdeling voor werken in SATB bezetting
+                                        is:</p>
+                                <div class="cols2">
+                                        <ul>
+                                                <li>Anke Muusse (S)</li>
+                                                <li>Joyce Vermeer (S)</li>
+                                                <li>Angeneta Kieskamp (S)</li>
+                                                <li>Rhona Lonergan (S)</li>
+                                                <li>Anne Hodgkinson (S)</li>
+                                                <li>Birthe Rubehn (A)</li>
+                                                <li>Vivian Stemerdink (A)</li>
+                                                <li>Marleen van Reenen (A)</li>
+                                                <li>Tonnie Sedee- de Wit (A)</li>
+                                                <li>Joost Fransen (T)</li>
+                                                <li>Rene Jakobs (T)</li>
+                                                <li>Piet Schipper (T)</li>
+                                                <li>Frits Muusse (B)</li>
+                                                <li>Jurgen van der Ent (B)</li>
+                                                <li>Stefan Op de Beek (B)</li>
+                                                <li>Peter van Zaanen (B)</li>
+                                        </ul>
                                 </div>
                         </div>
                         <h4>Zelenka, Jan Dismas - Ecce nunc benedicite, ZWV 99</h4>
