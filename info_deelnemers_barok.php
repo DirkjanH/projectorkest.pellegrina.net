@@ -49,7 +49,7 @@
                                                 <th>Deel</th>
                                                 <th>Soli</th>
                                                 <th>Koor</th>
-                                                <th>Cast</th>
+                                                <th>Solisten</th>
                                         </tr>
                                 </thead>
                                 <tbody>
