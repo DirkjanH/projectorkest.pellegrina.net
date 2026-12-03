@@ -40,6 +40,210 @@
                                 buitenland. Vier zangers en vijf instrumentalisten die afgelopen
                                 zomer niet van de partij waren, maken nu de bezetting compleet.
                         </p>
+                        <h2 class="w3-center w3-flat-belize-hole w3-table-all">Verdeling van
+                                de soli</h2>
+                        <table>
+                                <thead>
+                                        <tr>
+                                                <th>Componist</th>
+                                                <th>Werk</th>
+                                                <th>Deel</th>
+                                                <th>Soli</th>
+                                                <th>Koor</th>
+                                                <th>Cast</th>
+                                        </tr>
+                                </thead>
+                                <tbody>
+                                        <tr>
+                                                <td>Heinichen, Johann David</td>
+                                                <td>Concerto à 7 S.215</td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                                <td></td>
+                                        </tr>
+                                        <tr>
+                                                <td>Biber, Heinrich</td>
+                                                <td>De Profundis</td>
+                                                <td></td>
+                                                <td>satb</td>
+                                                <td>SATB</td>
+                                                <td>Birthe, Marleen, René, Stefan</td>
+                                        </tr>
+                                        <tr>
+                                                <td>Zelenka, Jan Dismas</td>
+                                                <td>Ecce nunc benedicite, ZWV 99</td>
+                                                <td></td>
+                                                <td>satb</td>
+                                                <td>SATB</td>
+                                                <td>Vivian, Birthe, Peter, Frits</td>
+                                        </tr>
+                                        <tr>
+                                                <td>Hasse, Johann Adolph</td>
+                                                <td>Miserere in c moll</td>
+                                                <td></td>
+                                                <td>ssaa</td>
+                                                <td>SSAA</td>
+                                                <td></td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>00:00 I. Miserere mei Deus</td>
+                                                <td>ssaa</td>
+                                                <td>SSAA</td>
+                                                <td>Joyce, Anne, Marie, Tonnie</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>03:44 II.Tibi soli peccavi</td>
+                                                <td>s</td>
+                                                <td></td>
+                                                <td>Joyce</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>12:15 IV. Libera me de sanguinibus Deus</td>
+                                                <td>aa</td>
+                                                <td></td>
+                                                <td>Vivian, Tonnie</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>15:06 V. Quoniam si voluisses</td>
+                                                <td>s</td>
+                                                <td></td>
+                                                <td>Anne</td>
+                                        </tr>
+                                        <tr>
+                                                <td>Heinichen, Johann David</td>
+                                                <td>Confitebor S.32</td>
+                                                <td></td>
+                                                <td>satb</td>
+                                                <td>SATB</td>
+                                                <td>Birthe, Vivian, Joost, Peter</td>
+                                        </tr>
+                                        <tr>
+                                                <td>Biber, Heinrich</td>
+                                                <td>Requiem in f</td>
+                                                <td></td>
+                                                <td>ssatb</td>
+                                                <td>SSATB</td>
+                                                <td>Jurgen, then Rhona, Anke, Marleen, René</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Te decet hymnus</td>
+                                                <td>bar dan SSATB</td>
+                                                <td></td>
+                                                <td>Rhona, Anke, Marleen, René, Jurgen</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Kyrie</td>
+                                                <td>SSATB soli tot m76</td>
+                                                <td></td>
+                                                <td>Vivian &amp; Tonnie, later Stefan &amp; Frits, then
+                                                        Tonnie as A</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Quantus tremor - Tuba mirum</td>
+                                                <td>SSATB soli tot m 52</td>
+                                                <td></td>
+                                                <td>Jurgen, then Vivian, Birthe, Tonnie</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Judex ergo</td>
+                                                <td>B dan SSA tot m 84</td>
+                                                <td></td>
+                                                <td>Rhona, Anke, Marleen, Joost, then m.121 Vivian,
+                                                        Tonnie, Marleen, René, Stefan</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Recordare</td>
+                                                <td>S1, AT, ripieno vanaf m 109</td>
+                                                <td></td>
+                                                <td>m. 159-162 Joost, then ripieno</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Inter oves</td>
+                                                <td>SSATB tot m 135, korte T solo m160-162</td>
+                                                <td></td>
+                                                <td>Jurgen, then m.19 Rhona, Anke, Marleen, René, Frits
+                                                </td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Offertorium Domine Jesu</td>
+                                                <td>B tot m 10</td>
+                                                <td></td>
+                                                <td></td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Libera eas</td>
+                                                <td>SSATB -rip vanaf m 47</td>
+                                                <td></td>
+                                                <td>Joyce, Marleen, Joost, Peter</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Hostias</td>
+                                                <td>S1,AT, dan B</td>
+                                                <td></td>
+                                                <td>Rhona, Anke, Marleen, Jan, Frits</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Osanna</td>
+                                                <td>SSATB tot m 44</td>
+                                                <td></td>
+                                                <td>Rhona, Tonnie, Jurgen</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Benedictus</td>
+                                                <td>s1, a, b</td>
+                                                <td></td>
+                                                <td></td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Agnus</td>
+                                                <td>SSATB - rip vanaf 29</td>
+                                                <td></td>
+                                                <td>Birthe, Anne, Marleen, Joost, Jurgen, from 25 Anne
+                                                        S1, Birthe S2</td>
+                                        </tr>
+                                        <tr>
+                                                <td></td>
+                                                <td></td>
+                                                <td>Communio Lux Aeterna</td>
+                                                <td>SSATB voor maar 7 maten</td>
+                                                <td></td>
+                                                <td>Anne, Birthe, Marleen, Joost, Jurgen</td>
+                                        </tr>
+                                </tbody>
+                        </table>
                         <p></p>
                         <h2 class="w3-center w3-flat-belize-hole">Repetitieschema</h2>
                         <ul>
