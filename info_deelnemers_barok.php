@@ -314,7 +314,7 @@
                                 </ul>
                         </div>
                         <div class="w3-panel w3-border w3-light-grey">
-                                <p><b>N.B.</b> de stemverdeling voor werken in SATB bezetting
+                                <p><b>N.B.</b> de stemverdeling voor de werken in SATB bezetting
                                         is:</p>
                                 <div class="cols2">
                                         <ul>
@@ -368,7 +368,7 @@
                                         <li>IV. Libera me de sanguinibus Deus</li>
                                         <li>V. Quoniam si voluisses</li>
                                 </ul>
-                                <p><b>N.B.</b> de stemverdeling SSAA is:</p>
+                                <p>De stemverdeling SSAA is:</p>
                                 <div class="cols2">
                                         <ul>
                                                 <li>Anke Muusse (S1)</li>
@@ -444,6 +444,29 @@
                                         <li><a href="https://pellegrina.net/pdf/2026-2/Biber/Biber - Requiem f - BC.pdf"
                                                         target="_blank">BC</a></li>
                                 </ul>
+                        </div>
+                        <div class="w3-panel w3-border w3-light-grey">
+                                <p><b>N.B.</b> de stemverdeling voor het Requiem is:</p>
+                                <div class="cols2">
+                                        <ul>
+                                                <li>Anke Muusse (S1)</li>
+                                                <li>Joyce Vermeer (S1)</li>
+                                                <li>Anne Hodgkinson (S1)</li>
+                                                <li>Angeneta Kieskamp (S2)</li>
+                                                <li>Rhona Lonergan (S2)</li>
+                                                <li>Birthe Rubehn (S2)</li>
+                                                <li>Vivian Stemerdink (A)</li>
+                                                <li>Marleen van Reenen (A)</li>
+                                                <li>Tonnie Sedee- de Wit (A)</li>
+                                                <li>Joost Fransen (T)</li>
+                                                <li>Rene Jakobs (T)</li>
+                                                <li>Piet Schipper (T)</li>
+                                                <li>Frits Muusse (B)</li>
+                                                <li>Jurgen van der Ent (B)</li>
+                                                <li>Stefan Op de Beek (B)</li>
+                                                <li>Peter van Zaanen (B)</li>
+                                        </ul>
+                                </div>
                         </div>
                         <h3>Alle deelnemers</h3>
                         <div class="cols2">
