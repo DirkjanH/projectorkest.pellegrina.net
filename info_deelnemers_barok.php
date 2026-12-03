@@ -26,7 +26,7 @@
                         Pellegrina</a></i> zomercursus</h2>
             <h1>Barokmuziek uit Centraal Europa</h1>
             <p>zaterdagavond 16 januari • Aanvang 20:00 uur</p>
-            <p>Grote of St. Barbarakerk • Culemborg</p>
+            <p>Grote of Sint-Barbarakerk • Grote Kerkstraat 4 • Culemborg</p>
         </header>
         <div class="w3-panel w3-white">
             <p>Alweer een tijdje terug heb ik sommige deelnemers van afgelopen
@@ -34,7 +34,7 @@
                 La Pellegrina barokcursus in Nieuw Sion met barokmuziek uit
                 Centraal Europa te herhalen. Daar werd enthousiast op
                 gereageerd. We kunnen nu het programma hernemen op
-                <strong>zaterdagavond 16 januari in de Grote of St. Barbarakerk
+                <strong>zaterdagavond 16 januari in de Grote of Sint-Barbarakerk
                     in Culemborg</strong>. Femke werkt weer met het orkest en
                 speelt mee als concertmeester. Dirkjan werkt met de solisten en
                 het koor en dirigeert het geheel. </p>
@@ -62,7 +62,7 @@
                     Oud-Katholieke Kerk Culemborg; eerst zangers met Dirkjan en
                     orkest met Femke, na de pauze gezamenlijk</li>
                 <li>zaterdag 16 januari: 17:00 generale repetitie en 20:00
-                    concert, beide in de Grote of St. Barbarakerk in Culemborg
+                    concert, beide in de Grote of Sint-Barbarakerk in Culemborg
                 </li>
             </ul>
             <p>De kosten voor deelname aan dit project bedragen € 95 p.p. De
