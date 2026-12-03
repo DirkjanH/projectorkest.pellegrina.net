@@ -204,7 +204,9 @@
                                         <li><a href="https://pellegrina.net/pdf/2026-2/Biber/Biber - Requiem f - BC.pdf"
                                                         target="_blank">BC</a></li>
                                 </ul>
-                                <h3>Alle deelnemers</h3>
+                        </div>
+                        <h3>Alle deelnemers</h3>
+                        <div class="cols2">
                                 <table class="w3-table-all">
                                         <thead>
                                                 <tr>
