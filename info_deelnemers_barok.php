@@ -246,9 +246,9 @@
                         <p></p>
                         <h2 class="w3-center w3-flat-belize-hole">Repetitieschema</h2>
                         <ul>
-                                <li>zaterdag 9 januari: repetitie middag (en eventueel avond) op
-                                        afspraak bij Dirkjan thuis in Utrecht, voor zangers, BC en
-                                        Dirkjan</li>
+                                <li>zaterdag 9 januari: repetitie overdag (en eventueel avond)
+                                        op afspraak bij Dirkjan thuis in Utrecht, voor zangers, BC
+                                        en Dirkjan</li>
                                 <li>vrijdag 15 januari, 14:00 - max. 21:00: repetitie in de
                                         Oud-Katholieke Kerk Culemborg; eerst zangers met Dirkjan en
                                         orkest met Femke, na de pauze gezamenlijk</li>
@@ -312,6 +312,30 @@
                                         <li><a href="https://pellegrina.net/pdf/2026-2/Biber_DP/Biber - De profundis - Organo.pdf"
                                                         target="_blank">BC part with empty stave</a></li>
                                 </ul>
+                                <div class="w3-panel w3-border w3-light-grey">
+                                        <p><b>N.B.</b> de stemverdeling voor werken in SATB
+                                                bezetting is:</p>
+                                        <div class="cols2">
+                                                <ul>
+                                                        <li>Anke Muusse (S)</li>
+                                                        <li>Joyce Vermeer (S)</li>
+                                                        <li>Angeneta Kieskamp (S)</li>
+                                                        <li>Rhona Lonergan (S)</li>
+                                                        <li>Anne Hodgkinson (S)</li>
+                                                        <li>Birthe Rubehn (A)</li>
+                                                        <li>Vivian Stemerdink (A)</li>
+                                                        <li>Marleen van Reenen (A)</li>
+                                                        <li>Tonnie Sedee- de Wit (A)</li>
+                                                        <li>Joost Fransen (T)</li>
+                                                        <li>Rene Jakobs (T)</li>
+                                                        <li>Piet Schipper (T)</li>
+                                                        <li>Frits Muusse (B)</li>
+                                                        <li>Jurgen van der Ent (B)</li>
+                                                        <li>Stefan Op de Beek (B)</li>
+                                                        <li>Peter van Zaanen (B)</li>
+                                                </ul>
+                                        </div>
+                                </div>
                         </div>
                         <h4>Zelenka, Jan Dismas - Ecce nunc benedicite, ZWV 99</h4>
                         <div class="cols3">
