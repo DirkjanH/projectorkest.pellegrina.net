@@ -481,11 +481,11 @@
                                 <p><b>N.B.</b> de stemverdeling voor het Requiem is:</p>
                                 <div class="cols2">
                                         <ul>
-                                                <li>Anke Muusse (S1)</li>
+                                                <li>Rhona Lonergan (S1)</li>
                                                 <li>Joyce Vermeer (S1)</li>
                                                 <li>Anne Hodgkinson (S1)</li>
+                                                <li>Anke Muusse (S2)</li>
                                                 <li>Angeneta Kieskamp (S2)</li>
-                                                <li>Rhona Lonergan (S2)</li>
                                                 <li>Birthe Rubehn (S2)</li>
                                                 <li>Vivian Stemerdink (A)</li>
                                                 <li>Marleen van Reenen (A)</li>
