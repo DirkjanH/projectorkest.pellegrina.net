@@ -31,15 +31,14 @@
                         <p>Grote of Sint-Barbarakerk • Grote Kerkstraat 4 • Culemborg</p>
                 </header>
                 <div class="w3-panel w3-white">
-                        <p>Alweer een tijdje terug heb ik sommige deelnemers van afgelopen
-                                zomer gevraagd of ze zin zouden hebben om het slotconcert van de
-                                La Pellegrina barokcursus in Nieuw Sion met barokmuziek uit
-                                Centraal Europa te herhalen. Daar werd enthousiast op
-                                gereageerd. We kunnen nu het programma hernemen op
+                        <p>We kunnen het slotconcert van de zomercursus hernemen op
                                 <strong>zaterdagavond 16 januari in de Grote of Sint-Barbarakerk
                                         in Culemborg</strong>. Femke werkt weer met het orkest en
                                 speelt mee als concertmeester. Dirkjan werkt met de solisten en
-                                het koor en dirigeert het geheel.
+                                het koor en dirigeert het geheel. Niet alle deelnemers van
+                                afgelopen zomer zijn weer beschikbaar, met name die uit het
+                                buitenland. Vier zangers en vijf instrumentalisten die afgelopen
+                                zomer niet van de partij waren, maken nu de bezetting compleet.
                         </p>
                         <p></p>
                         <h2 class="w3-center w3-flat-belize-hole">Repetitieschema</h2>
