@@ -223,10 +223,6 @@
                                                         <td>sopraan</td>
                                                 </tr>
                                                 <tr>
-                                                        <td>Angeneta Kieskamp</td>
-                                                        <td>sopraan in het koor, blokfluit 2</td>
-                                                </tr>
-                                                <tr>
                                                         <td>Rhona Lonergan</td>
                                                         <td>sopraan</td>
                                                 </tr>
@@ -235,12 +231,16 @@
                                                         <td>sopraan</td>
                                                 </tr>
                                                 <tr>
+                                                        <td>Angeneta Kieskamp</td>
+                                                        <td>sopraan in het koor, blokfluit 2</td>
+                                                </tr>
+                                                <tr>
                                                         <td>Birthe Rubehn</td>
-                                                        <td>sopraan 2</td>
+                                                        <td>mezzosopraan</td>
                                                 </tr>
                                                 <tr>
                                                         <td>Vivian Stemerdink</td>
-                                                        <td>mezzosopraan/alt</td>
+                                                        <td>mezzosopraan</td>
                                                 </tr>
                                                 <tr>
                                                         <td>Marleen van Reenen</td>
@@ -255,7 +255,7 @@
                                                         <td>tenor</td>
                                                 </tr>
                                                 <tr>
-                                                        <td>Rene Jakobs</td>
+                                                        <td>René Jakobs</td>
                                                         <td>tenor</td>
                                                 </tr>
                                                 <tr>
@@ -356,7 +356,7 @@
                                                 </tr>
                                                 <tr>
                                                         <td>David Jorritsma</td>
-                                                        <td>klavecimbel, orgel of claviorganum</td>
+                                                        <td>claviorganum</td>
                                                 </tr>
                                         </tbody>
                                 </table>
