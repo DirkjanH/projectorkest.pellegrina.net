@@ -131,116 +131,104 @@
                                                 <td>Requiem in f</td>
                                                 <td></td>
                                                 <td>ssatb</td>
-                                                <td>SSATB</td>
-                                                <td>Jurgen, then Rhona, Anke, Marleen, René</td>
+                                                <td></td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Te decet hymnus</td>
                                                 <td>bar dan SSATB</td>
-                                                <td></td>
-                                                <td>Rhona, Anke, Marleen, René, Jurgen</td>
+                                                <td>Jurgen, then Rhona, Anke, Marleen, René</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Kyrie</td>
                                                 <td>SSATB soli tot m76</td>
-                                                <td></td>
-                                                <td>Vivian &amp; Tonnie, later Stefan &amp; Frits, then
-                                                        Tonnie as A</td>
+                                                <td>Rhona, Anke, Marleen, René, Jurgen</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Quantus tremor - Tuba mirum</td>
                                                 <td>SSATB soli tot m 52</td>
-                                                <td></td>
-                                                <td>Jurgen, then Vivian, Birthe, Tonnie</td>
+                                                <td>Vivian &amp; Tonnie, later Stefan &amp; Frits, then
+                                                        Tonnie as A</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Judex ergo</td>
                                                 <td>B dan SSA tot m 84</td>
-                                                <td></td>
-                                                <td>Rhona, Anke, Marleen, Joost, then m.121 Vivian,
-                                                        Tonnie, Marleen, René, Stefan</td>
+                                                <td>Jurgen, then Vivian, Birthe, Tonnie</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Recordare</td>
                                                 <td>S1, AT, ripieno vanaf m 109</td>
-                                                <td></td>
-                                                <td>m. 159-162 Joost, then ripieno</td>
+                                                <td>Rhona, Anke, Marleen, Joost, then m.121 Vivian,
+                                                        Tonnie, Marleen, René, Stefan</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
-                                                <td>Inter oves</td>
-                                                <td>SSATB tot m 135, korte T solo m160-162</td>
+                                                <td>Lacrimosa</td>
                                                 <td></td>
-                                                <td>Jurgen, then m.19 Rhona, Anke, Marleen, René, Frits
-                                                </td>
+                                                <td>Ripieno t/m 159. 159-162 Joost, then ripieno</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Offertorium Domine Jesu</td>
                                                 <td>B tot m 10</td>
-                                                <td></td>
-                                                <td></td>
+                                                <td>Jurgen</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Libera eas</td>
-                                                <td>SSATB -rip vanaf m 47</td>
                                                 <td></td>
-                                                <td>Joyce, Marleen, Joost, Peter</td>
+                                                <td>m.19 Rhona, Anke, Marleen, René, Frits, Ripieno
+                                                        vanaf m 47</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Hostias</td>
-                                                <td>S1,AT, dan B</td>
-                                                <td></td>
-                                                <td>Rhona, Anke, Marleen, Jan, Frits</td>
+                                                <td>S1, AT, dan B</td>
+                                                <td>Joyce, Marleen, Joost, Peter</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
-                                                <td>Osanna</td>
-                                                <td>SSATB tot m 44</td>
-                                                <td></td>
-                                                <td>Rhona, Tonnie, Jurgen</td>
+                                                <td>Sanctus - Osanna</td>
+                                                <td>Ripieno tot m. 23</td>
+                                                <td>Rhona, Anke, Marleen, Peter, Frits, dan Ripieno
+                                                        vanaf m. 44</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Benedictus</td>
                                                 <td>s1, a, b</td>
-                                                <td></td>
-                                                <td></td>
+                                                <td>Rhona, Tonnie, Jurgen</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Agnus</td>
                                                 <td>SSATB - rip vanaf 29</td>
-                                                <td></td>
                                                 <td>Birthe, Anne, Marleen, Joost, Jurgen, from 25 Anne
-                                                        S1, Birthe S2</td>
+                                                        S1, Birthe S2; Ripieno vanaf m. 29</td>
                                         </tr>
                                         <tr>
                                                 <td></td>
                                                 <td></td>
                                                 <td>Communio Lux Aeterna</td>
-                                                <td>SSATB voor maar 7 maten</td>
                                                 <td></td>
-                                                <td>Anne, Birthe, Marleen, Joost, Jurgen</td>
+                                                <td>m. 61: Anne, Birthe, Marleen, Joost, Jurgen, dan m.
+                                                        70 Ripieno</td>
                                         </tr>
                                 </tbody>
                         </table>
