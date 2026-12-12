@@ -86,9 +86,16 @@ a:visited {
 @media (max-width: 700px) {
   .concert-layout {
     flex-direction: column;
+    margin: 16px 0;
+  }
+
+  .concert-layout > a {
+    display: block;
+    width: 100%;
   }
 
   .concert-image {
+    display: block;
     width: 100%;
     max-width: 100%;
   }
