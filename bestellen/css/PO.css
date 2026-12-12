@@ -75,7 +75,7 @@ a:visited {
   width: 350px;
   max-width: 350px;
   height: auto;
-  border: 0;
+  border: 1px solid #777777;
 }
 
 .concert-text {
