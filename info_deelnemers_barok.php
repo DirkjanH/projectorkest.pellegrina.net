@@ -4,7 +4,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="utf-8">
     <link href="bestellen/css/PO.css" rel="stylesheet" type="text/css">
-    <title>Barokmuziek uit Centraal Europa - informatie voor deelnemers</title>
+    <title>Barokmuziek uit het hart van Europa - informatie voor deelnemers</title>
     <style>
     .cols3 {
         column-count: 3;
@@ -24,7 +24,7 @@
             <h2>Herhalingsconcert <i><a href="https://www.pellegrina.net"
                         target="_blank" class="w3-text-white">La
                         Pellegrina</a></i> zomercursus</h2>
-            <h1>Barokmuziek uit Centraal Europa</h1>
+            <h1>Barokmuziek uit het hart van Europa</h1>
             <p>zaterdagavond 16 januari • Aanvang 20:00 uur</p>
             <p>Grote of Sint-Barbarakerk • Grote Kerkstraat 4 • Culemborg</p>
         </header>
