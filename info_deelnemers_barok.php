@@ -20,7 +20,7 @@
 <body>
     <div class="TekstpaginaAchtergrond">
         <header class="w3-container w3-text-white"
-            style="background-color: #B52407">
+            style="background-color: #765551">
             <h2>Herhalingsconcert <i><a href="https://www.pellegrina.net"
                         target="_blank" class="w3-text-white">La
                         Pellegrina</a></i> zomercursus</h2>
