@@ -64,6 +64,36 @@ a:visited {
   }
 }
 
+.concert-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.concert-image {
+  flex: 0 0 350px;
+  width: 350px;
+  max-width: 350px;
+  height: auto;
+  border: 0;
+}
+
+.concert-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+@media (max-width: 700px) {
+  .concert-layout {
+    flex-direction: column;
+  }
+
+  .concert-image {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
 img {
   border: 1px solid #000000;
 }
