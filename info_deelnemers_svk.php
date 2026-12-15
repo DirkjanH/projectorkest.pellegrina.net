@@ -63,6 +63,9 @@
                         target="_blank"> Aanmeldformulier voor orkestleden </a>
                 </h3>
             </div>
+            <p> Op deze pagina vind je de <a href="deelnemers_svk.htm"
+                    target="_blank">lijst van alle deelnemers</a> aan <i>Het
+                    Bruidshemd</i>. </p>
             <hr>
             <h4>De repetities en het concert zijn als volgt gepland:</h4>
             <h2 class="w3-center w3-brown">Repetitieschema</h2>
