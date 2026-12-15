@@ -1,22 +1,25 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta charset="utf-8">
     <link href="bestellen/css/PO.css" rel="stylesheet" type="text/css">
-    <title>Barokmuziek uit het hart van Europa - informatie voor deelnemers</title>
+    <title>Barokmuziek uit het hart van Europa - informatie voor deelnemers
+    </title>
     <style>
-    .cols3 {
-        column-count: 3;
-    }
-
-    @media (max-width: 700px) {
         .cols3 {
-            column-count: 1;
+            column-count: 3;
         }
-    }
+
+        @media (max-width: 700px) {
+            .cols3 {
+                column-count: 1;
+            }
+        }
     </style>
 </head>
+
 <body>
     <div class="TekstpaginaAchtergrond">
         <header class="w3-container w3-text-white"
@@ -39,6 +42,8 @@
                 buitenland. Vier zangers en vijf instrumentalisten die afgelopen
                 zomer niet van de partij waren, maken nu de bezetting compleet.
             </p>
+            <p>De complete lijst van deelnemers aan het herhalingsconcert vind
+                je <a href="deelnemers_barok.php" target="_blank">hier</a>.</p>
             <h2 class="w3-center w3-flat-belize-hole">Verdeling van de soli</h2>
             <table class="w3-table-all">
                 <thead>
@@ -659,4 +664,5 @@
         </div>
     </div>
 </body>
+
 </html>
