@@ -359,6 +359,7 @@
                         <li>Angeneta Kieskamp (S)</li>
                         <li>Rhona Lonergan (S)</li>
                         <li>Anne Hodgkinson (S)</li>
+                        <li>Irma van Dalen (S)</li>
                         <li>Birthe Rubehn (A)</li>
                         <li>Vivian Stemerdink (A)</li>
                         <li>Marleen van Reenen (A)</li>
@@ -412,6 +413,7 @@
                         <li>Anne Hodgkinson (S1)</li>
                         <li>Anke Muusse (S2)</li>
                         <li>Angeneta Kieskamp (S2)</li>
+                        <li>Irma van Dalen (S2)</li>
                         <li>Birthe Rubehn (A1)</li>
                         <li>Vivian Stemerdink (A1)</li>
                         <li>Marleen van Reenen (A2)</li>
@@ -488,6 +490,7 @@
                         <li>Rhona Lonergan (S1)</li>
                         <li>Joyce Vermeer (S1)</li>
                         <li>Anne Hodgkinson (S1)</li>
+                        <li>Irma van Dalen (S1)</li>
                         <li>Anke Muusse (S2)</li>
                         <li>Angeneta Kieskamp (S2)</li>
                         <li>Birthe Rubehn (S2)</li>
@@ -533,6 +536,10 @@
                         <tr>
                             <td>Angeneta Kieskamp</td>
                             <td>sopraan in het koor, blokfluit 2</td>
+                        </tr>
+                        <tr>
+                            <td>Irma van Dalen</td>
+                            <td>sopraan in het koor</td>
                         </tr>
                         <tr>
                             <td>Birthe Rubehn</td>
