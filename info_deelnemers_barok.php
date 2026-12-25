@@ -42,8 +42,6 @@
                 buitenland. Vier zangers en vijf instrumentalisten die afgelopen
                 zomer niet van de partij waren, maken nu de bezetting compleet.
             </p>
-            <p>De complete lijst van deelnemers aan het herhalingsconcert vind
-                je <a href="deelnemers_barok.htm" target="_blank">hier</a>.</p>
             <h2 class="w3-center w3-flat-belize-hole">Verdeling van de soli</h2>
             <table class="w3-table-all">
                 <thead>
